@@ -1,6 +1,7 @@
 # MODELLAZIONE DI UN MESTOLO
 ### 1. Disposizione delle foto nell’area di lavoro.
 ### Realizzare le tre foto dell’oggetto evidenziando i tre punti di vista (dall’alto, frontale, laterale) e disporre le immagini sui tre piani x,y,x.
+![](https://github.com/e-lazzarotto/labmod17_ex1/blob/master/img/tutorial/img_1.jpg)
 ### 2. Modellazione
 ### Partendo dalla vista laterale inserire una sfera composta da 8 segmenti.
 ### Applicando il modificatore Edit poly eliminare i vertici della metà superiore della sfera.
