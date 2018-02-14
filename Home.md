@@ -19,3 +19,4 @@
 ### Applicare il modificatore Shell in modo da inspessire l'oggetto.
 ### ![](https://github.com/e-lazzarotto/labmod17_ex1/blob/master/img/tutorial/Immagine1.png)
 ### Applicare il modificatore Turbosmooth.
+![](https://github.com/e-lazzarotto/labmod17_ex1/blob/master/img/tutorial/Immagine7.png)
